@@ -1,0 +1,26 @@
+[
+  {
+    "query": "ranking retrieval",
+    "labels": {
+      "a": 3,
+      "c": 2,
+      "b": 0
+    }
+  },
+  {
+    "query": "flood forecasting",
+    "labels": {
+      "b": 3,
+      "a": 0,
+      "c": 0
+    }
+  },
+  {
+    "query": "unanswerable",
+    "labels": {
+      "a": 0,
+      "b": 0,
+      "c": 0
+    }
+  }
+]
