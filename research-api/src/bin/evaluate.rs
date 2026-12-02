@@ -10,7 +10,7 @@ fn main()->Result<(),Box<dyn std::error::Error>> {
     let count=corpus.len();
     let ids:std::collections::HashSet<_>=corpus.iter().map(|p|p.id.clone()).collect();
     if cases.iter().any(|c|c.labels.iter().any(|(id,g)|!ids.contains(id)||*g>3)) {return Err("invalid qrels".into());}
-    let index=Bm25::new(corpus)?;
+    let index=Bm25::new(corpus).map_err(std::io::Error::other)?;
     let mut results=Vec::new();
     for k in [5,10,20] {
         let (mut r,mut m,mut n,mut valid)=(0.0,0.0,0.0,0usize);
