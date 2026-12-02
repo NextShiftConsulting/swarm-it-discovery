@@ -116,6 +116,11 @@ const IndexPage: React.FC<PageProps<{ allMdx: { nodes: DiscoveryNode[] } }>> = (
             </p>
           </div>
 
+          <p className="text-lg text-blue-100 dark:text-blue-200 max-w-3xl mx-auto mb-8 text-center">
+            Our scientific ambition: a research website that publishes not only what it discovers,
+            but also reproducible evidence of how it becomes better at discovery.
+          </p>
+
           {/* Search Box */}
           <div className="max-w-2xl mx-auto">
             <div className="relative">
