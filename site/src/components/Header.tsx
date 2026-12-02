@@ -31,6 +31,7 @@ const navItems: DropdownNavLink[] = [
     to: "/",
     dropdown: [
       { label: "Reviews", to: "/reviews" },
+      { label: "Research Search", to: "/research-search" },
     ],
   },
   {
