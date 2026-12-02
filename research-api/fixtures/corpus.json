@@ -1,0 +1,29 @@
+[
+  {
+    "id": "a",
+    "title": "Neural ranking",
+    "abstract_text": "Cross encoder retrieval reranking",
+    "source_url": "https://example.invalid/a",
+    "tags": [
+      "retrieval"
+    ]
+  },
+  {
+    "id": "b",
+    "title": "Flood risk",
+    "abstract_text": "Hydrology and flood forecasting",
+    "source_url": "https://example.invalid/b",
+    "tags": [
+      "hydrology"
+    ]
+  },
+  {
+    "id": "c",
+    "title": "Semantic retrieval",
+    "abstract_text": "Dense embeddings for ranking",
+    "source_url": "https://example.invalid/c",
+    "tags": [
+      "retrieval"
+    ]
+  }
+]
